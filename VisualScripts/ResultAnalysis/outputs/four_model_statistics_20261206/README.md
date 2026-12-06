@@ -1,5 +1,7 @@
 # 四类模型的 Exp2 留出统计
 
+**口径修订：** 本目录保留 mean>0 支持集 F1 的历史版本。发生概率头的分类能力请使用相邻 `four_model_statistics_20261207` 目录的修订图，该图直接读取已存 gate F1；其余四项指标沿用本图。
+
 图中比较四个留出星系的总 SFR 精度、成星格识别及空间份额分布。沿用此前主对照的训练批次；Hurdle 统一使用 B 组 mean 图。Fiducial4 尚未训练 Hurdle，保留空位并明确标记。PNG 为 300 dpi；PDF/SVG 保留矢量和可编辑文字。
 
 ## 数据与指标
@@ -22,7 +24,7 @@ Hurdle mean=pμ 通常有大量微小正值，严格 >0 的二分类判据会将
 主要复用此前四折统计、Fiducial Hurdle 比较的 metrics/morphology_scores，以及 Model0.75/Fiducial7 比较的 metrics/frames/sources。`sources.json` 记录每个实际读取文件的 SHA-256；`metrics.csv` 和补充表记录各训练目录。未改动历史结果。
 
 ```powershell
-& D:/conda_envs/physics_ai/python.exe VisualScripts/ResultAnalysis/plot_four_model_statistics.py --output-dir VisualScripts/ResultAnalysis/outputs/新的目录 --qa-scripts C:/Users/augus/.agents/skills/nature-figure/scripts
+& D:/conda_envs/physics_ai/python.exe VisualScripts/ResultAnalysis/plot_four_model_statistics.py --output-dir VisualScripts/ResultAnalysis/outputs/新的目录 --f1-mode mean-support --qa-scripts C:/Users/augus/.agents/skills/nature-figure/scripts
 ```
 
 图的类型为 quantitative grid，证据顺序为总量误差→发生位置→空间份额。图幅 19×10.4 inch，供组会屏幕展示。复用原柱状图的配色和类别布局，新指标依据上述定义映射。代码包含指标范围、有限性、帧数、正式训练完成状态、重复行、已存 MAE 与形态均值核验。
