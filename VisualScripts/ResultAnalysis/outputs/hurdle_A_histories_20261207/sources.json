@@ -1,0 +1,70 @@
+{
+  "sha256": {
+    "Results\\Fiducial_Hurdle_Comparison_20261121\\out_series.csv": "4476d62231f0f94c43935d8503975a36dc79def3e6c0d6bb4dfdc0d6cfdcb6b5",
+    "Results\\Hurdle_Model075_Fiducial7_Comparison_20261124\\frames.csv.gz": "776bf5f319840d083412e68657ae7bd49ee1eb09134babea1bee7ec369ca0c1f",
+    "Results\\Fiducial_Hurdle_Comparison_20261121\\training.csv": "abf9ea01d3173410572d66e39a320da4bcb26284ebdc69a39210be4dca74ddbd",
+    "Results\\Hurdle_Model075_Fiducial7_Comparison_20261124\\sources.csv": "0e280ace0001d81c96a8b9f6aef9f25f33c91177fb198def80359856deefb275",
+    "Results\\Fiducial_Hurdle_Comparison_20261121\\metrics.csv": "4d9f983ebf829eb807bf6b8c5dd6c537e4f2cd2f27816e97943f4dce4edd549d",
+    "Results\\Hurdle_Model075_Fiducial7_Comparison_20261124\\metrics.csv": "1d708c041bdb5c6b887445fd6fcb6dd61e3ab86202992bc642aa588decc01715"
+  },
+  "runs": [
+    {
+      "galaxy": "Fiducial",
+      "N": 8429,
+      "seed": 42,
+      "output": "A mean",
+      "run": "Results/Fiducial_Hurdle_Formal/Exp2_Rh12x20_FiveRuns_Closure_v7_LOO_disk_galaxy_fiducial_SFRUNet_seed42_20261121_092419_0dd64fc7",
+      "time_min": 0.62,
+      "time_max": 12.4875,
+      "MAE_check": 0.14615891882527035,
+      "gaps": [
+        [
+          2.4937500000000004,
+          3.2
+        ],
+        [
+          4.6825,
+          5.1625000000000005
+        ],
+        [
+          7.56,
+          7.7
+        ]
+      ]
+    },
+    {
+      "galaxy": "Fiducial7",
+      "N": 7025,
+      "seed": 42,
+      "output": "A mean",
+      "run": "Results\\Fiducial7_Hurdle_Formal\\Fiducial7_Hurdle_A_20261123_161038_3841b222",
+      "time_min": 0.62,
+      "time_max": 12.4875,
+      "MAE_check": 5.4468724317031265,
+      "gaps": [
+        [
+          5.14375,
+          7.0875
+        ],
+        [
+          10.1,
+          11.23875
+        ]
+      ]
+    },
+    {
+      "galaxy": "Model075",
+      "N": 954,
+      "seed": 42,
+      "output": "A mean",
+      "run": "Results\\Model075_Hurdle_Formal\\Model075_Hurdle_A_20261122_194749_3842571b",
+      "time_min": 0.5750000000000001,
+      "time_max": 12.4875,
+      "MAE_check": 1.076043740373392,
+      "gaps": []
+    }
+  ],
+  "units": "Msun/yr",
+  "gap_rule": "dt > 5 * median(dt); no interpolation",
+  "selection": "common seed42; no out-based model selection"
+}
